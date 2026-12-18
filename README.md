@@ -2,6 +2,8 @@
 
 I build React and TypeScript products: dashboards, AI agent interfaces and Android apps. Based in Nairobi, Kenya.
 
+**[Visit my website](https://frank-bosire.vercel.app)** for a matatu ride through my work.
+
 ## Recent work
 
 - **[AGNT5 open source](https://github.com/search?q=author%3AFrankRight+org%3Aagnt5dev+is%3Amerged&type=pullrequests):** 59 merged pull requests to its SDKs, templates and agent skills
